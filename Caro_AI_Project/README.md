@@ -37,11 +37,13 @@ Hệ thống bao gồm năm thành phần chính tách biệt theo kiến trúc 
 
 ## 3. Phân công thành viên & Quản lý GitHub
 
-| Thành viên           | MSSV       | Phụ trách chính                                                                                                            | Đóng góp |
-| -------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------- | -------- |
-| **Trương Văn Thiện** | 3123410356 | Xây dựng lõi môi trường & luật Caro 11×11; cài đặt `Random`, `Heuristic`; phát triển giao diện Streamlit                   | 33,3%    |
-| **Trần Hồ Minh Hải** | 3123410092 | Cài đặt và tối ưu `Minimax/Alpha-Beta`, `MCTS (UCT)`; thực hiện ablation study cho Alpha-Beta và MCTS                      | 33,3%    |
-| **Lê Thị Trúc Ly**   | 3123410210 | Xây dựng pipeline dữ liệu Self-play, huấn luyện & đánh giá `Policy Network`; tổ chức giải đấu vòng tròn và tổng hợp chỉ số | 33,4%    |
+| Thành viên | MSSV | Phụ trách chính | Đóng góp |
+| --- | --- | --- | ---: |
+| **Trương Văn Thiện** | 3123410356 | Đặc tả API môi trường và kiểm thử tích hợp. Cài đặt Random, ghi log, sinh và xử lý dữ liệu self-play. Tổ chức giải vòng tròn, tổng hợp thống kê và đóng gói bản nộp. | 33,3% |
+| **Trần Hồ Minh Hải** | 3123410092 | Phát triển giao diện Streamlit, cài đặt MCTS/UCT, thiết kế và huấn luyện PolicyNet. Tích hợp NeuralAgent, chuẩn bị slide và video demo. | 33,3% |
+| **Lê Thị Trúc Ly** | 3123410210 | Xây dựng bàn cờ và luật Caro, cài đặt Heuristic và Minimax/Alpha-Beta. Kiểm thử chiến thuật, thực hiện hai thí nghiệm ablation về Alpha-Beta và số lượt mô phỏng MCTS, phụ trách poster. | 33,4% |
+
+[Bảng phân công chi tiết và kế hoạch từng tuần](docs/Phan_cong_thanh_vien.md)
 
 ### Quy trình làm việc và minh chứng đóng góp trên GitHub
 
